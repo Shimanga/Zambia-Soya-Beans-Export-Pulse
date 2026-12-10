@@ -1,4 +1,3 @@
-"""Data quality checks. Run first. Prints every issue found and writes them to the data_checks sheet of outputs/results.xlsx"""
 import pandas as pd
 from common import sheet, load_trade, reset_results, save_table
 
