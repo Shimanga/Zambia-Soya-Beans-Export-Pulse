@@ -2,14 +2,14 @@
 
 **A decision-support model for a Lusaka-based farmer group choosing between selling at the FRA price and exporting.**
 
-This project studies Zambia's soya bean export market in 2021 and 2022. It asks what a farmer group is left with once the exchange rate is applied correctly and the cost of hauling beans to the border is taken out. The analysis has two parts. The market overview describes where soya beans are grown, who buys them, what they pay and how Zambia compares with other exporters. The decision model then turns those prices into a netback for each destination and compares it with the price paid by the Food Reserve Agency (FRA).
+This project studies Zambia's soya bean export market in 2021 and 2022. It asks what a farmer group is left with once the exchange rate is applied correctly and the cost of hauling beans to the border is taken out. The analysis has two parts. The market overview describes where soya beans are grown, who buys them, the export unit values by destination and how Zambia compares with other exporters. The decision model then turns those prices into a netback for each destination and compares it with the price paid by the Food Reserve Agency (FRA).
 
 ## Key findings
 
-- Export prices looked far above the FRA price in 2021 and only slightly above it in 2022. At each year's average exchange rate the premium was 29 percent in 2021 and 4 percent in 2022.
+- At each year's average exchange rate, Zambia's export unit value was 29 percent above the gross FRA depot price in 2021 and 4 percent above it in 2022.
 - After the cost of hauling from Lusaka, exporting beat the net FRA price in 2021 for India, South Africa and Tanzania. In 2022 only Tanzania did, and South Africa fell short by K0.19 per kg.
-- At the higher smallholder transport rate, exporting loses to the FRA price at every destination in both years.
-- The best paying destination changed between years, and Zimbabwe paid below the FRA price in both.
+- At the higher smallholder transport rate, exporting loses to the net FRA price at every destination in both years.
+- The destination with the highest export unit value changed between years, and Zimbabwe's was below the FRA depot price in both.
 - Zambia's export earnings fell from USD 21.5 million to USD 12.3 million because fewer tonnes were sold. Export policy shaped both years.
 - Two years is a thin window. Soya cake earns four to seven times the export value of raw beans, so a bean sold to a local processor may still reach the export market.
 
@@ -21,13 +21,13 @@ Central and Eastern provinces grow 69 percent of the crop, with Central at 41 pe
 
 ![Soya bean production by province](Images/fig3_production_by_province.png)
 
-### Who buys and what they pay
+### Destination export unit values
 
-Export prices differ widely by destination and change from year to year. India paid the most in 2021 and one of the least in 2022. Tanzania paid the most in 2022. Zimbabwe paid below the FRA price in both years. The chart converts each dollar price at the average exchange rate for the year.
+Export unit values differ widely by destination and change from year to year. India recorded the highest export unit value in 2021 and one of the lowest in 2022. Tanzania recorded the highest in 2022. Zimbabwe's export unit value was below the FRA depot price in both years. The chart converts each dollar value at the average exchange rate for the year. These are national export unit values, so they indicate market levels and do not establish what a particular farmer group would receive.
 
-![Export price by destination against the FRA depot price](Images/fig8_export_price_by_destination.png)
+![Export unit value by destination against the FRA depot price](Images/fig8_export_price_by_destination.png)
 
-An interactive view of export prices and quantities by destination is on [Tableau Public](https://public.tableau.com/app/profile/shimanga.mubitana/viz/Book1_17648309333440/Dashboard1).
+An interactive view of export unit values and quantities by destination is on [Tableau Public](https://public.tableau.com/app/profile/shimanga.mubitana/viz/Book1_17648309333440/Dashboard1).
 
 ### The local alternative
 
@@ -35,7 +35,7 @@ The FRA price was K10 per kg in 2021 and K11 per kg in 2022. A single FRA price 
 
 ### How Zambia compares with other exporters
 
-Zambia sold at slightly lower prices than Tanzania and South Africa in both years and well above Mozambique. Prices are compared in US dollars to avoid exchange rate effects. Malawi 2021 (USD 2.36 per kg, three times the sample median) looks like a data error and is excluded.
+Zambia's export unit values were slightly lower than those of Tanzania and South Africa in both years and well above those of Mozambique. The comparison is in US dollars to avoid exchange rate effects. Malawi 2021 (USD 2.36 per kg, three times the sample median) looks like a data error and is excluded.
 
 ![Export unit values by exporter](Images/fig2_competitor_unit_values_usd.png)
 
@@ -55,7 +55,7 @@ Soya cake earned 4.0 times the value of raw beans in 2021 and 6.8 times in 2022.
 
 ### The exchange rate matters
 
-Converting every price at a single fixed rate of K23 per USD puts Zambia's export unit value 48 percent above the FRA depot price in 2021 and 41 percent above in 2022. At the average rate for each year (K20.02 and K16.94) the premium is 29 percent and 4 percent. Because the kwacha was stronger in 2022, each dollar earned fewer kwacha.
+Converting every price at a single fixed rate of K23 per USD puts Zambia's export unit value 48 percent above the gross FRA depot price in 2021 and 41 percent above in 2022. At the average rate for each year (K20.02 and K16.94) the premium is 29 percent and 4 percent. Because the kwacha was stronger in 2022, each dollar earned fewer kwacha.
 
 ![Premium by exchange rate treatment](Images/fig1_premium_flat_vs_year_fx.png)
 
@@ -65,13 +65,13 @@ The comparison is made at the group's store. Cost to export is the transport rat
 
 Three transport rates are tested. The two transport-cost benchmarks come from Nsomba and Roberts (IGC, 2023) and are converted at each year's exchange rate. The IGC reference rate is US$0.04 per tonne-km in 2021. For 2022 it is US$0.0567, a time-weighted rate that reflects the report's increase to US$0.06 from March 2022 (two months at US$0.04 and ten at US$0.06). The IGC high rate of US$0.06 is the stress test. For 2021 it is hypothetical because the report applies it only from March 2022. The third rate is K4 per tonne-km from the FAO/UNIDO (2025) soya bean value chain report. That is a smallholder transport benchmark and not a commercial export freight rate, so it works as a high-cost comparison.
 
-At the IGC reference rate, exporting beat the net FRA price in 2021 for India (by K4.23 per kg), South Africa (K1.92) and Tanzania (K1.84). In 2022 only Tanzania did (K1.61). South Africa narrowly failed, short by K0.19. At the IGC high rate the picture is the same with slightly smaller margins. At the K4 smallholder rate exporting loses everywhere in both years. Zimbabwe never wins because its export price is below the FRA price before any cost is counted.
+At the IGC reference rate, exporting beat the net FRA price in 2021 for India (by K4.23 per kg), South Africa (K1.92) and Tanzania (K1.84). In 2022 only Tanzania did (K1.61). South Africa narrowly failed, short by K0.19. At the IGC high rate the picture is the same with slightly smaller margins. At the K4 smallholder rate exporting loses everywhere in both years. Zimbabwe never wins because its export unit value is below the gross FRA depot price before any cost is counted.
 
 The farthest haul at which exporting still beats FRA shows how much room each route has. In 2022 it is about 2,780 km for Tanzania against an actual haul of 1,100 km. For South Africa it is about 1,550 km against 1,750 km, so that route narrowly fails.
 
 ![Farthest haul at which export beats FRA](Images/fig5_breakeven_cost_by_destination.png)
 
-The heatmap shows the wider picture for the weighted average export price. The dotted lines mark the route cost of each destination at the IGC reference rate. The blue dashed line marks the actual annual average exchange rate for that year.
+The heatmap shows the wider picture for the weighted average export unit value. The dotted lines mark the route cost of each destination at the IGC reference rate. The blue dashed line marks the actual annual average exchange rate for that year.
 
 ![Sensitivity heatmap](Images/fig4_sensitivity_heatmap.png)
 
@@ -83,9 +83,9 @@ Tanzania was the only destination that stayed competitive against the FRA price 
 
 Cost to export (ZMW per kg) = transport rate (ZMW per tonne-km) divided by 1,000, multiplied by haul distance (km). USD rates are converted at the exchange rate of the year being modelled.
 
-Netback from export (ZMW per kg) = export price (USD per kg) x exchange rate (ZMW per USD) minus cost to export.
+Netback from export (ZMW per kg) = export unit value (USD per kg) x exchange rate (ZMW per USD) minus cost to export.
 
-Net FRA price (ZMW per kg) = FRA price minus the cost of delivering to the depot. The delivery cost is the FAO/UNIDO smallholder rate of K4 per tonne-km, divided by 1,000 and multiplied by an assumed depot distance of 100 km. The 4 is a sourced rate. The 100 km is derived from the FAO/UNIDO farm budgets and should be replaced with the real distance. This gives a delivery cost of K0.40 per kg and net FRA prices of K9.60 per kg in 2021 (K10 less K0.40) and K10.60 per kg in 2022 (K11 less K0.40).
+Net FRA price (ZMW per kg) = FRA price minus the cost of delivering to the depot. The delivery cost is the FAO/UNIDO smallholder rate of K4 per tonne-km, divided by 1,000 and multiplied by an assumed depot distance of 100 km. The K4 per tonne-km rate comes from the FAO/UNIDO report. The 100 km depot distance is an estimate derived from its farm budgets and should be replaced with the actual distance when known. This gives a delivery cost of K0.40 per kg and net FRA prices of K9.60 per kg in 2021 (K10 less K0.40) and K10.60 per kg in 2022 (K11 less K0.40).
 
 Export-specific handling costs are not established in the sources, so they are set to zero. The workbook has a parameter for them. Handling that a farmer group incurs under both options cancels out of the comparison.
 
@@ -134,6 +134,6 @@ outputs/           results.xlsx with every result table
 - Add processor prices as a second local option and rerun the decision rule.
 - Add destination quantities and build an allocation model that maximises total net returns subject to market capacity limits.
 - Use monthly exchange rates and extend the years covered.
-- Add uncertainty in export prices, transport costs and exchange rates.
+- Add uncertainty in export unit values, transport costs and exchange rates.
 
 *Analysis by Shimanga Mubitana. Transport-cost benchmarks are from Nsomba and Roberts (2023), Building Competitive Agricultural Markets for Zambia, Unlocking Export Potential (IGC and CCRED). The smallholder transport benchmark is from FAO and UNIDO (2025), The Soya Bean Value Chain in Zambia, Analysis and Strategy Design 2024 to 2033. Exchange rates are annual averages from Penn World Table 11.0. A farmer-facing summary of this analysis is in the Agriculture in Zambia article on Zambia's soya bean export pulse.*
